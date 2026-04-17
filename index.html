@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HUSTLE HAULIX INC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none !important;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+            transition: box-shadow 0.15s ease-in-out;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Header -->
+    <header class="w-full bg-white shadow-md fixed top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="/" class="text-2xl font-bold text-blue-900">HUSTLE HAULIX INC</a>
+            <nav class="hidden md:flex space-x-6 font-medium">
+                <a href="#who" class="hover:text-blue-700">Who We Are</a>
+                <a href="#vision" class="hover:text-blue-700">Our Vision</a>
+                <a href="#apply" class="hover:text-blue-700">Contact us</a>
+            </nav>
+            <div class="hidden md:flex flex-col text-right text-sm">
+                <a href="tel:+16463220076" class="font-medium hover:text-blue-700">📞 (646) 322-0076</a>
+                <a href="mailto:info@hustlehaulix.org
+" class="text-gray-600 hover:text-blue-700">✉
+                    info@hustlehaulix.org</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 bg-gradient-to-r from-blue-900 to-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-6xl font-bold mb-6">HUSTLE HAULIX INC</h2>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+                LIVE BIG, DREAM BIG, EARN BIG.
+            </p>
+            <a href="#apply" class="bg-white text-blue-900 text-lg px-8 py-3 rounded-2xl shadow-lg hover:bg-gray-100">
+                Contact us
+            </a>
+        </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section id="who" class="py-20 max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <img src="./img/img.png" alt="Truck" class="rounded-2xl" />
+            <div>
+                <h3 class="text-3xl font-bold mb-6">Who We Are</h3>
+                <p class="text-lg text-gray-700 mb-4">
+                    HUSTLE HAULIX INC is a logistics company committed to connecting skilled drivers
+                    with reliable freight opportunities. We work with Amazon freight and independent shippers
+                    across the U.S., ensuring efficiency and trust in every load.
+                </p>
+                <p class="text-lg text-gray-700">
+                    Our strength is our drivers – we believe in fair pay, safety, and long-term partnerships.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Vision -->
+    <section id="vision" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h3 class="text-3xl font-bold mb-6">Our Vision</h3>
+            <p class="text-lg text-gray-700 max-w-3xl mx-auto">
+                At HUSTLE HAULIX INC, our vision is to build a trusted network of drivers
+                and freight solutions nationwide. We strive for safety, transparency,
+                and innovation in logistics while empowering drivers with reliable income
+                and professional growth.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="apply" class="py-20 max-w-3xl mx-auto px-6">
+        <h3 class="text-3xl font-bold mb-8 text-center">Contact us</h3>
+        <form action="https://formsubmit.co/info@hustlehaulix.org" method="POST"
+            class="grid gap-6 bg-white p-8 rounded-2xl shadow-lg">
+
+            <!-- Name Field -->
+            <div class="relative">
+                <i class="ph ph-user text-gray-400 absolute left-4 top-1/2 transform -translate-y-1/2"></i>
+                <input type="text" name="name" placeholder="Full Name"
+                    class="p-4 pl-12 rounded-xl border border-gray-300 w-full" required />
+            </div>
+
+            <!-- Email Field -->
+            <div class="relative">
+                <i class="ph ph-envelope text-gray-400 absolute left-4 top-1/2 transform -translate-y-1/2"></i>
+                <input type="email" name="email" placeholder="Email"
+                    class="p-4 pl-12 rounded-xl border border-gray-300 w-full" required />
+            </div>
+
+            <!-- Phone Field -->
+            <div class="relative">
+                <i class="ph ph-phone text-gray-400 absolute left-4 top-1/2 transform -translate-y-1/2"></i>
+                <input type="text" name="phone" id="phone" placeholder="(+1) ___-___-____"
+                    class="p-4 pl-12 rounded-xl border border-gray-300 w-full" required />
+            </div>
+
+            <!-- Message Field -->
+            <div class="relative">
+                <i class="ph ph-chat-text text-gray-400 absolute left-4 top-4"></i>
+                <textarea name="message" placeholder="Your Message" rows="4"
+                    class="p-4 pl-12 rounded-xl border border-gray-300 w-full"></textarea>
+            </div>
+
+            <!-- Consent -->
+            <div class="flex items-start space-x-3">
+                <input type="hidden" name="SMSconsent" value="false">
+
+                <input type="checkbox" name="SMSconsent" value="true" class="mt-1" />
+                <p class="text-sm text-gray-600 text-left">
+                    By checking this box, you agree to receive SMS messages about <b>Delivery notifications</b> from
+                    <b>HUSTLE HAULIX INC</b> about services,
+                    updates, and logistics-related information. You can reply <strong>STOP</strong> to unsubscribe at
+                    any time. Reply <strong>HELP</strong> for support. Message & data rates may apply . Messaging and
+                    frequency may vary. Learn more in our <a href="/policy.html" class="underline">Privacy Policy</a>
+                    and <a href="/terms.html" class="underline">Terms & Conditions</a>.
+                </p>
+            </div>
+
+            <!-- FormSubmit settings -->
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="New submission from hustlehaulix.org">
+            <input type="hidden" name="_next" value="https://hustlehaulix.org/thankyou.html">
+
+
+            <button type="submit" class="bg-blue-900 text-white rounded-xl py-3">Submit</button>
+        </form>
+    </section>
+
+    <!-- Contact Info -->
+    <section id="contact" class="py-12 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h4 class="text-2xl font-semibold mb-3">Contact Information</h4>
+            <p class="text-lg text-gray-700 mb-2"><a href="tel:+16463220076" class="hover:text-blue-700">📞 (646) 322-0076</a></p>
+            <p class="text-lg text-gray-700"><a href="mailto:info@hustlehaulix.org" class="hover:text-blue-700">✉
+                    info@hustlehaulix.org</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-6 text-center">
+        <p>&copy; 2025 HUSTLE HAULIX INC. All rights reserved.</p>
+    </footer>
+
+    <!-- JS for smooth scroll and US phone mask -->
+    <script>
+        // Smooth scroll
+        document.querySelectorAll(".nav-link, .company-link").forEach(link => {
+            link.addEventListener("click", function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute("data-target");
+                if (targetId) {
+                    document.getElementById(targetId).scrollIntoView({ behavior: "smooth" });
+                } else {
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+            });
+        });
+
+        // US Phone number mask with +1 prefix
+        const phoneInput = document.getElementById("phone");
+        phoneInput.addEventListener("input", function (e) {
+            let x = e.target.value.replace(/\D/g, '');
+            if (x.startsWith('1')) x = x.substring(1);
+            x = x.substring(0, 10);
+            let formatted = '+1 ';
+            if (x.length > 0) formatted += '(' + x.substring(0, 3);
+            if (x.length >= 4) formatted += ') ' + x.substring(3, 6);
+            if (x.length >= 7) formatted += '-' + x.substring(6, 10);
+            e.target.value = formatted;
+        });
+    </script>
+
+</body>
+
+
+</html>
